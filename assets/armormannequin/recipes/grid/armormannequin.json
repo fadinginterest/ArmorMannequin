@@ -1,0 +1,125 @@
+[
+    {
+        "ingredientPattern": "H,B,N",
+        "ingredients": {
+            "H": { "type": "block", "code": "game:hay-normal-ud" },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 1,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-head", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "_H_,_H_,BNB",
+        "ingredients": {
+            "H": { "type": "block", "code": "game:hay-normal-ud" },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 3,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-legs", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "BHB,BNB,BBB",
+        "ingredients": {
+            "H": { "type": "block", "code": "game:hay-normal-ud" },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 3,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-torso", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "H,B,N",
+        "ingredients": {
+            "H": { "type": "item", "code": "game:cattailtops", "quantity": 4 },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 1,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-head", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "_H_,_H_,BNB",
+        "ingredients": {
+            "H": { "type": "item", "code": "game:cattailtops", "quantity": 4 },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 3,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-legs", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "BHB,BNB,BBB",
+        "ingredients": {
+            "H": { "type": "item", "code": "game:cattailtops", "quantity": 4 },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 3,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-torso", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "H,B,N",
+        "ingredients": {
+            "H": { "type": "item", "code": "game:papyrustops", "quantity": 4 },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 1,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-head", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "_H_,_H_,BNB",
+        "ingredients": {
+            "H": { "type": "item", "code": "game:papyrustops", "quantity": 4 },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 3,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-legs", "quantity": 1 }
+    },
+    {
+        "ingredientPattern": "BHB,BNB,BBB",
+        "ingredients": {
+            "H": { "type": "item", "code": "game:papyrustops", "quantity": 4 },
+            "B": { "type": "item", "code": "game:plank-*" },
+            "N": { "type": "item", "code": "game:metalnailsandstrips-*" }
+        },
+        "width": 3,
+        "height": 3,
+        "output": { "type": "item", "code": "armormannequin:armormannequin-torso", "quantity": 1 }
+    },
+    {
+      "ingredientPattern": "H,T,L",
+      "ingredients": {
+        "H": {
+          "type": "item",
+          "code": "armormannequin:armormannequin-head"
+        },
+        "T": {
+          "type": "item",
+          "code": "armormannequin:armormannequin-torso"
+        },
+        "L": {
+          "type": "item",
+          "code": "armormannequin:armormannequin-legs"
+        }
+      },
+      "width": 1,
+      "height": 3,
+      "output": {
+        "type": "item",
+        "code": "game:armorstand",
+        "quantity": 1
+      }
+    }
+]

@@ -1,0 +1,51 @@
+{
+  "textures": {
+    "normal-westeast": { "base": "game:block/reed/basket/normal-westeast" },
+    "oak": { "base": "game:block/wood/debarked/oak" }
+  },
+  "code": "armormannequin-legs",
+  "class": "ItemArmorMannequin",
+  "shape": { "base": "armormannequin:block/wood/mannequin/legs" },
+  "creativeinventory": {
+    "general": [ "*" ],
+    "items": [ "*" ]
+  },
+  "heldTpIdleAnimation": "holdunderarm",
+  "maxstacksize": 1,
+  "combustibleProps": {
+    "burnTemperature": 600,
+    "burnDuration": 10
+  },
+  "guiTransform": {
+    "rotation": {
+      "x": 0,
+      "y": 180,
+      "z": 180
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.7,
+      "z": 0.5
+    },
+    "scale": 1.07,
+    "rotate": true
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.9,
+      "y": -1,
+      "z": -0.5
+    },
+    "rotation": {
+      "x": -91,
+      "y": -12,
+      "z": -87
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 1,
+      "z": 0.5
+    },
+    "scale": 0.8
+  }
+}

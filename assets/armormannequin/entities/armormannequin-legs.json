@@ -1,0 +1,59 @@
+{
+  "code": "armormannequin-legs",
+  "class": "EntityArmorStand",
+  "tags": [ "inanimate" ],
+  "hitboxSize": {
+    "x": 0.5,
+    "y": 1.3
+  },
+  "eyeHeight": 1.0,
+  "knockbackResistance": 99,
+  "weight": 500,
+  "attributes": {
+    "skinBaseTextureKey": "seraph",
+    "useSlotPrefix": true
+  },
+  "behaviorConfigs": {
+    "rideableaccessories": {
+      "wearableSlots": [
+        {
+          "code": "legs",
+          "forCategoryCodes": [ "armorlegs" ],
+          "attachmentPointCode": "LegsAP",
+          "stepParentTo": { "": { "elementName": "Legs" } }
+        }
+      ],
+      "useShiftAttach": true
+    },
+    "selectionboxes": {
+      "selectionBoxes": [ "LegsAP" ]
+    }
+  },
+  "client": {
+    "renderer": "Shape",
+    "shape": { "base": "armormannequin:block/wood/mannequin/legs" },
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 0,
+        "airDragFactor": 0
+      },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" }
+    ]
+  },
+  "server": {
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 0,
+        "airDragFactor": 0
+      },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" }
+    ]
+  },
+  "sounds": {
+    "hurt": "player/slap"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "item-armormannequin-head": "Armor Mannequin Head",
+  "item-armormannequin-torso": "Armor Mannequin Torso",
+  "item-armormannequin-legs": "Armor Mannequin Legs",
+
+  "entity-armormannequin-head": "Armor Mannequin Head",
+  "entity-armormannequin-torso": "Armor Mannequin Torso",
+  "entity-armormannequin-legs": "Armor Mannequin Legs",
+
+  "item-creature-armormannequin-head": "Armor Mannequin Head",
+  "item-creature-armormannequin-torso": "Armor Mannequin Torso",
+  "item-creature-armormannequin-legs": "Armor Mannequin Legs",
+
+  "creature-armormannequin:armormannequin-head-selectionbox-HeadAP": "Head slot",
+  "creature-armormannequin:armormannequin-torso-selectionbox-BodyAP": "Body slot",
+  "creature-armormannequin:armormannequin-legs-selectionbox-LegsAP": "Legs slot",
+
+  "tabname-armormannequin": "Armor Mannequin"
+}

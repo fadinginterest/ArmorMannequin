@@ -1,0 +1,53 @@
+{
+  "textures": {
+    "normal-westeast": { "base": "game:block/reed/basket/normal-westeast" },
+    "oak": { "base": "game:block/wood/debarked/oak" },
+    "seraph": { "base": "game:entity/humanoid/seraph-naked" }
+  },
+  "code": "armormannequin-head",
+  "class": "ItemArmorMannequin",
+  "shape": { "base": "armormannequin:block/wood/mannequin/head" },
+  "creativeinventory": {
+    "general": [ "*" ],
+    "items": [ "*" ]
+  },
+  "heldTpIdleAnimation": "holdbothhandslarge",
+  "maxstacksize": 1,
+  "combustibleProps": {
+    "burnTemperature": 600,
+    "burnDuration": 10
+  },
+
+  "guiTransform": {
+    "rotation": {
+      "x": 0,
+      "y": 180,
+      "z": 180
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.4,
+      "z": 0.5
+    },
+    "scale": 1.6,
+    "rotate": true
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.5,
+      "y": -0.25,
+      "z": -0.29
+    },
+    "rotation": {
+      "x": -80,
+      "y": 12,
+      "z": -104
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.3,
+      "z": 0.5
+    },
+    "scale": 1
+  }
+}

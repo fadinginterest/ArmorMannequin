@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "armormannequin",
+  "name": "Armor Mannequin",
+  "version": "1.0.6",
+  "description": "Adds armor display mannequin parts for head, torso, and legs.",
+  "authors": [ "Dweomer" ],
+  "dependencies": {
+    "game": "1.22.0",
+    "survival": "1.22.0"
+  }
+}

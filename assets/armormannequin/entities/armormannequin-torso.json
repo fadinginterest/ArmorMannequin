@@ -1,0 +1,59 @@
+{
+  "code": "armormannequin-torso",
+  "class": "EntityArmorStand",
+  "tags": [ "inanimate" ],
+  "hitboxSize": {
+    "x": 0.5,
+    "y": 1.4
+  },
+  "eyeHeight": 1.2,
+  "knockbackResistance": 99,
+  "weight": 500,
+  "attributes": {
+    "skinBaseTextureKey": "seraph",
+    "useSlotPrefix": true
+  },
+  "behaviorConfigs": {
+    "rideableaccessories": {
+      "wearableSlots": [
+        {
+          "code": "body",
+          "forCategoryCodes": [ "armorbody" ],
+          "attachmentPointCode": "BodyAP",
+          "stepParentTo": { "": { "elementName": "ASUpperBody" } }
+        }
+      ],
+      "useShiftAttach": true
+    },
+    "selectionboxes": {
+      "selectionBoxes": [ "BodyAP" ]
+    }
+  },
+  "client": {
+    "renderer": "Shape",
+    "shape": { "base": "armormannequin:block/wood/mannequin/torso" },
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 0,
+        "airDragFactor": 0
+      },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" }
+    ]
+  },
+  "server": {
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 0,
+        "airDragFactor": 0
+      },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" }
+    ]
+  },
+  "sounds": {
+    "hurt": "player/slap"
+  }
+}

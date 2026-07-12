@@ -1,0 +1,59 @@
+{
+  "code": "armormannequin-head",
+  "class": "EntityArmorStand",
+  "tags": [ "inanimate" ],
+  "hitboxSize": {
+    "x": 0.4,
+    "y": 0.5
+  },
+  "eyeHeight": 0.4,
+  "knockbackResistance": 99,
+  "weight":  500,
+  "attributes": {
+    "skinBaseTextureKey": "seraph",
+    "useSlotPrefix": true
+  },
+  "behaviorConfigs": {
+    "rideableaccessories": {
+      "wearableSlots": [
+        {
+          "code": "head",
+          "forCategoryCodes": [ "armorhead" ],
+          "attachmentPointCode": "HeadAP",
+          "stepParentTo": { "": { "elementName": "Head" } }
+        }
+      ],
+      "useShiftAttach": true
+    },
+    "selectionboxes": {
+      "selectionBoxes": [ "HeadAP" ]
+    }
+  },
+  "client": {
+    "renderer": "Shape",
+    "shape": { "base": "armormannequin:block/wood/mannequin/head" },
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 0,
+        "airDragFactor":  0
+      },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" }
+    ]
+  },
+  "server": {
+    "behaviors": [
+      {
+        "code": "passivephysics",
+        "groundDragFactor": 0,
+        "airDragFactor": 0
+      },
+      { "code": "selectionboxes" },
+      { "code": "rideableaccessories" }
+    ]
+  },
+  "sounds": {
+    "hurt": "player/slap"
+  }
+}
